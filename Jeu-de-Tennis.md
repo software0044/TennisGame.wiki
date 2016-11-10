@@ -1,6 +1,6 @@
 **Architecture technique**
 
-**ANGULARJS**
+**ANGULARJS 1**
 - index.html
 - app.js
 - players.html

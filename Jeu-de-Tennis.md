@@ -1,4 +1,4 @@
-**Architecture technique : **
+**Architecture technique :**
 
 **AngularJS 1.0**
 - index.html

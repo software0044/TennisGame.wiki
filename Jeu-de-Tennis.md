@@ -1,6 +1,6 @@
 **Architecture technique**
 
-- **ANGULARJS**
+**ANGULARJS**
 - index.html
 - app.js
 - players.html
@@ -8,7 +8,7 @@
 - style.css
 - lib/angular.min.js
 
-- **JAVA EE**
+**JAVA EE**
 - Player.java
 - Score.java
 - ScoreTest.java

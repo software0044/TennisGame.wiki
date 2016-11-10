@@ -1,5 +1,8 @@
 **ARCHITECTURE TECHNIQUE :**
 
+**Tomcat**
+- apache-tomcat-8.5.6/webapps/Tennis.war
+
 **AngularJS 1.0**
 - index.html
 - app.js
@@ -14,9 +17,6 @@
 - ScoreTest.java
 - TennisService.java
 - TennisDao.java
-
-**Tomcat**
-- apache-tomcat-8.5.6/webapps/Tennis.war
 
 
 **REGLES DU JEU :**

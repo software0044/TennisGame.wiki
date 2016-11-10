@@ -1,13 +1,19 @@
 **Architecture technique**
 
+- **ANGULARJS**
 - index.html
-dfd
-
 - app.js
 - players.html
 - game.html
 - style.css
 - lib/angular.min.js
+
+- **JAVA EE**
+- Player.java
+- Score.java
+- ScoreTest.java
+- TennisService.java
+- TennisDao.java
 
 **Règles du jeu :**
 

@@ -1,4 +1,4 @@
-**Architecture technique :**
+**ARCHITECTURE TECHNIQUE :**
 
 **AngularJS 1.0**
 - index.html
@@ -15,7 +15,7 @@
 - TennisService.java
 - TennisDao.java
 
-**Règles du jeu :**
+**REGLES DU JEU :**
 
 Dans ce kata, vous vous focaliserez sur le score d'un set de Tennis.
 La base:
@@ -36,5 +36,5 @@ Le cas du tie-break en fin de set doit être traité.
 Apres qu'une partie soit gagnée, le joueur gagnant doit être déterminé.
 on doit pouvoir suivre le score de chaque joueurs à tout moment durant la partie.
 
-**Requis techniques** :
+**REQUIS TECHNIQUES :** :
 Java, AngularJS, TDD.

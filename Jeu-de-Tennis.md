@@ -1,12 +1,13 @@
 **Architecture technique**
 
-index.html
-app.js
-players.html
-game.html
-style.css
-lib
-- angular.min.js
+- index.html
+-- dfd
+
+- app.js
+- players.html
+- game.html
+- style.css
+- lib/angular.min.js
 
 **Règles du jeu :**
 

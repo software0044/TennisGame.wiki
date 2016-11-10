@@ -18,3 +18,5 @@ Le cas "deuce" doit être traité.
 Le cas du tie-break en fin de set doit être traité.
 Apres qu'une partie soit gagnée, le joueur gagnant doit être déterminé.
 on doit pouvoir suivre le score de chaque joueurs à tout moment durant la partie.
+
+**Requis techniques** : Java, AngularJS, TDD.

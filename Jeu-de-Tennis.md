@@ -1,6 +1,6 @@
 **Architecture technique**
 
-**ANGULARJS 1**
+** AngularJS 1.0 **
 - index.html
 - app.js
 - players.html
@@ -8,7 +8,7 @@
 - style.css
 - lib/angular.min.js
 
-**JAVA EE**
+** Java EE**
 - Player.java
 - Score.java
 - ScoreTest.java

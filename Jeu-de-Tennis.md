@@ -1,3 +1,13 @@
+**Architecture technique**
+
+index.html
+app.js
+players.html
+game.html
+style.css
+lib
+- angular.min.js
+
 **Règles du jeu :**
 
 Dans ce kata, vous vous focaliserez sur le score d'un set de Tennis.
@@ -19,4 +29,5 @@ Le cas du tie-break en fin de set doit être traité.
 Apres qu'une partie soit gagnée, le joueur gagnant doit être déterminé.
 on doit pouvoir suivre le score de chaque joueurs à tout moment durant la partie.
 
-**Requis techniques** : Java, AngularJS, TDD.
+**Requis techniques** :
+Java, AngularJS, TDD.

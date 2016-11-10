@@ -1,7 +1,7 @@
 **Architecture technique**
 
 - index.html
--- dfd
+dfd
 
 - app.js
 - players.html

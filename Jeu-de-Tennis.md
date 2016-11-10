@@ -15,6 +15,10 @@
 - TennisService.java
 - TennisDao.java
 
+**Tomcat**
+- apache-tomcat-8.5.6/webapps/Tennis.war
+
+
 **REGLES DU JEU :**
 
 Dans ce kata, vous vous focaliserez sur le score d'un set de Tennis.
@@ -35,6 +39,7 @@ Le cas "deuce" doit être traité.
 Le cas du tie-break en fin de set doit être traité.
 Apres qu'une partie soit gagnée, le joueur gagnant doit être déterminé.
 on doit pouvoir suivre le score de chaque joueurs à tout moment durant la partie.
+
 
 **REQUIS TECHNIQUES :**
 Java, AngularJS, TDD.
